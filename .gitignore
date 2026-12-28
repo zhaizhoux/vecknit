@@ -1,0 +1,6 @@
+/vecknit
+*.exe
+*.out
+*.test
+coverage.txt
+.DS_Store
